@@ -3,44 +3,309 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Científico</title>
+    <title>David Ferrer Zamora | Bioinformática y Biotecnología</title>
+    <meta name="description" content="Portfolio científico de David Ferrer Zamora. Investigador predoctoral en bioinformática y genómica aplicada a cultivos subtropicales y mediterráneos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-    <img src="first_logo.png" alt="Logo Personal" class="logo">
-    <h1>Portfolio David Ferrer</h1>
+
+    <!-- Barra de navegación superior -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="brand">
+                <img src="first_logo.png" alt="Logo David Ferrer" class="logo">
+                <span>David Ferrer</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#experiencia">Experiencia</a></li>
+                    <li><a href="#publicaciones">Publicaciones</a></li>
+                    <li><a href="#formacion">Formación</a></li>
+                    <li><a href="#divulgacion">Divulgación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar modo claro/oscuro">🌓</button>
+        </div>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="sobre-mi.html">Sobre Mí</a></li>
-            <li><a href="divulgacion.html">Divulgación</a></li>
-            <li><a href="experiencia.html">Experiencia</a></li>
-            
-            <li><a href="publicaciones.html">Publicaciones</a></li>
-            <li><a href="formacion.html">Formación</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-    </nav>
     <main>
-        <p>Bienvenido a mi portfolio científico. Usa el menú para navegar por las diferentes secciones.</p>
-        <section class="intro">
-    <h2>Sobre el Portafolio</h2>
-    <p>
-        La creación de este portfolio surge de la necesidad de mostrar mi trayectoria profesional, experiencia y desarrollo en el ámbito de la biotecnología. Aunque la creación de este tipo de material ha planteado desafíos debido a las limitaciones de diseño y mi experiencia previa, he trabajado para optimizar su estructura y lograr una presentación clara y profesional.
-    </p>
-    <p>
-        Cada detalle, desde la elección de colores hasta el contraste visual, se ha realizado buscando mejorar la legibilidad y adaptarlo a mis preferencias personales. Este portafolio refleja tanto mi compromiso profesional como mi interés en proporcionar información accesible y estéticamente agradable.
-    </p>
-    <p>
-        Para agilizar el proceso y asegurar una calidad técnica elevada, he integrado herramientas de inteligencia artificial como parte del proyecto Momentum de competencias digitales. Esta colaboración me ha permitido combinar creatividad, tecnología y profesionalismo en un espacio único donde se destaca mi recorrido en investigación y biotecnología.
-    </p>
-</section>
+        <!-- HERO / INICIO -->
+        <section id="inicio" class="hero">
+            <div class="badge">Investigador Predoctoral · Programa MOMENTUM (CSIC)</div>
+            <h1>David Ferrer Zamora</h1>
+            <p class="hero-subtitle">
+                Biotecnólogo y bioinformático especializado en <strong>genómica comparativa</strong>, análisis de variantes y desarrollo de herramientas computacionales aplicadas a cultivos subtropicales y mediterráneos.
+            </p>
+            <div class="hero-actions">
+                <a href="David Ferrer Zamora CV es.pdf" target="_blank" class="btn btn-primary">Descargar CV (PDF)</a>
+                <a href="#publicaciones" class="btn btn-secondary">Ver trabajos y publicaciones</a>
+                <a href="https://www.linkedin.com/in/david-ferrer-zamora/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+            </div>
+        </section>
 
+        <!-- SOBRE MÍ Y PROYECTO ACTUAL -->
+        <section id="sobre-mi" class="section">
+            <div class="section-header">
+                <h2>Sobre Mí</h2>
+                <p>Trayectoria entre el laboratorio húmedo y la genómica computacional</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text card">
+                    <p>
+                        Soy graduado en <strong>Biotecnología</strong> por la Universidad de Almería, con un <strong>Máster en Biotecnología Industrial y Agroalimentaria</strong> y un <strong>Máster en Biología Molecular</strong>. Durante mi formación adquirí una sólida base experimental en biología molecular, microbiología agrícola y control de calidad.
+                    </p>
+                    <p>
+                        Actualmente desarrollo mi labor investigadora en el marco del proyecto <strong>MOMENTUM</strong>, centrando mi trabajo en la <strong>bioinformática aplicada a cultivos subtropicales y mediterráneos</strong> (como aguacate y mango), diseñando pipelines de análisis genómico y plataformas web para la exploración de datos biológicos.
+                    </p>
+                    <div class="skills-group">
+                        <span class="tag">Genómica y SNP Discovery</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">R</span>
+                        <span class="tag">SLURM / HPC</span>
+                        <span class="tag">Biología Molecular</span>
+                        <span class="tag">Microbiología</span>
+                    </div>
+                </div>
+
+                <div class="about-media card">
+                    <img src="laboratorio.jpg" alt="David Ferrer trabajando en el laboratorio" loading="lazy">
+                    <span class="caption">Trabajo experimental en laboratorio de biotecnología</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA PROFESIONAL -->
+        <section id="experiencia" class="section">
+            <div class="section-header">
+                <h2>Experiencia Profesional</h2>
+                <p>Investigación académica, industria biotecnológica y docencia</p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item card">
+                    <div class="timeline-meta">
+                        <span class="date">Actualidad</span>
+                        <span class="location">IHSM-La Mayora (CSIC - UMA) · Proyecto MOMENTUM</span>
+                    </div>
+                    <h3>Investigador Predoctoral en Bioinformática y Genómica</h3>
+                    <p>
+                        Análisis genómico a gran escala y desarrollo de herramientas bioinformáticas aplicadas a cultivos subtropicales y mediterráneos. Incluye una <strong>estancia internacional de investigación de 3 meses en la Universidad de Murdoch (Australia)</strong> bajo la tutela del Dr. Rajeev Varshney.
+                    </p>
+                </article>
+
+                <article class="timeline-item card">
+                    <div class="timeline-meta">
+                        <span class="date">Investigación Aplicada</span>
+                        <span class="location">Kimitec · Área de Microbiología</span>
+                    </div>
+                    <h3>Investigador en Biotecnología Agrícola</h3>
+                    <p>
+                        Desarrollo y caracterización de soluciones microbiológicas aplicadas a la agricultura sostenible y bioestimulación de cultivos.
+                    </p>
+                </article>
+
+                <article class="timeline-item card">
+                    <div class="timeline-meta">
+                        <span class="date">Industria</span>
+                        <span class="location">Briseis</span>
+                    </div>
+                    <h3>Técnico de Control de Calidad</h3>
+                    <p>
+                        Control de calidad microbiológico y físico-químico, así como análisis de aguas en la industria cosmética.
+                    </p>
+                </article>
+
+                <article class="timeline-item card">
+                    <div class="timeline-meta">
+                        <span class="date">Docencia</span>
+                        <span class="location">Formación Universitaria y FP</span>
+                    </div>
+                    <h3>Profesor Particular de Ciencias Biomédicas</h3>
+                    <p>
+                        Docencia personalizada para estudiantes de Grado, Máster y Formación Profesional en las áreas de microbiología, genética y bioquímica.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PUBLICACIONES Y TRABAJOS ACADÉMICOS -->
+        <section id="publicaciones" class="section">
+            <div class="section-header">
+                <h2>Publicaciones y Trabajos Académicos</h2>
+                <p>Haz clic en cada trabajo para desplegar el resumen o descargar la memoria completa</p>
+            </div>
+
+            <div class="pub-list">
+                <article class="pub-card card">
+                    <div class="pub-header" onclick="toggleDetails('tfm')">
+                        <div>
+                            <span class="pub-type">Trabajo Fin de Máster</span>
+                            <h3>Búsqueda de soportes para la inoculación de bacterias degradadoras de plásticos en suelos</h3>
+                        </div>
+                        <span class="pub-icon" id="icon-tfm">+</span>
+                    </div>
+                    <div class="pub-details" id="tfm">
+                        <p>
+                            <strong>Resumen:</strong> Este estudio investigó la eficacia de distintos soportes para la inoculación de bacterias capaces de degradar plásticos en suelos. Se evaluó la viabilidad y la actividad enzimática de estas bacterias, demostrando que ciertos soportes optimizan la biodegradación y ofrecen alternativas sostenibles frente a la contaminación por plásticos en ambientes terrestres.
+                        </p>
+                        <div class="pub-footer">
+                            <div class="skills-group">
+                                <span class="tag">Degradación de plásticos</span>
+                                <span class="tag">Sostenibilidad</span>
+                                <span class="tag">Bioingeniería</span>
+                            </div>
+                            <a href="TFM David Ferrer Zamora_FINAL_V2.pdf" target="_blank" class="btn btn-sm btn-secondary">Ver TFM (PDF) ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card card">
+                    <div class="pub-header" onclick="toggleDetails('tfg')">
+                        <div>
+                            <span class="pub-type">Trabajo Fin de Grado</span>
+                            <h3>Evolución de grupos microbianos funcionales en el co-compostaje del alga invasora <i>Rugulopteryx okamurae</i> y residuos vegetales</h3>
+                        </div>
+                        <span class="pub-icon" id="icon-tfg">+</span>
+                    </div>
+                    <div class="pub-details" id="tfg">
+                        <p>
+                            <strong>Resumen:</strong> Caracterización de grupos microbianos de interés agronómico durante el co-compostaje del alga invasora <i>Rugulopteryx okamurae</i> con poda de jardinería y restos hortícolas. El compost final presentó altas concentraciones de amonificantes, nitrificantes, fijadores de nitrógeno y solubilizadores de fósforo y potasio, destacando su potencial biofertilizante.
+                        </p>
+                        <div class="pub-footer">
+                            <div class="skills-group">
+                                <span class="tag"><i>Rugulopteryx okamurae</i></span>
+                                <span class="tag">Biofertilizantes</span>
+                                <span class="tag">Economía circular</span>
+                            </div>
+                            <a href="TFG David Ferrer Zamora.pdf" target="_blank" class="btn btn-sm btn-secondary">Ver TFG (PDF) ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card card">
+                    <div class="pub-header" onclick="toggleDetails('congreso')">
+                        <div>
+                            <span class="pub-type">Comunicación a Congreso · MAPAMA (2021)</span>
+                            <h3>Co-compostaje de arribazones de <i>Rugulopteryx okamurae</i> con residuos agrícolas y de jardinería</h3>
+                        </div>
+                        <span class="pub-icon" id="icon-congreso">+</span>
+                    </div>
+                    <div class="pub-details" id="congreso">
+                        <p>
+                            <strong>Resumen:</strong> Presentado en el 50º Seminario de Técnicos y Especialistas en Horticultura (Canarias, 2021). Evaluación de la viabilidad del compostaje de arribazones de <i>Rugulopteryx okamurae</i> combinados con residuos agrícolas como agentes estructurantes para promover la economía circular en zonas costeras afectadas.
+                        </p>
+                        <div class="pub-footer">
+                            <div class="skills-group">
+                                <span class="tag">Horticultura</span>
+                                <span class="tag">Compostaje</span>
+                                <span class="tag">Valorización de residuos</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FORMACIÓN ACADÉMICA Y COMPLEMENTARIA -->
+        <section id="formacion" class="section">
+            <div class="section-header">
+                <h2>Formación Académica y Especialización</h2>
+                <p>Títulos universitarios y capacitación en bioinformática, IA y ciencias de la vida</p>
+            </div>
+
+            <div class="degrees-grid">
+                <div class="card degree-card">
+                    <span class="date">2024 – 2026</span>
+                    <h3>Máster en Biología Molecular</h3>
+                    <p>CEMP</p>
+                </div>
+                <div class="card degree-card">
+                    <span class="date">2021 – 2022</span>
+                    <h3>Máster en Biotecnología Industrial y Agroalimentaria</h3>
+                    <p>Universidad de Almería</p>
+                </div>
+                <div class="card degree-card">
+                    <span class="date">2017 – 2021</span>
+                    <h3>Grado en Biotecnología</h3>
+                    <p>Universidad de Almería</p>
+                </div>
+            </div>
+
+            <!-- Cursos complementarios agrupados de forma limpia y desplegable -->
+            <details class="courses-accordion card" open>
+                <summary>Formación Complementaria y Certificaciones (14 cursos)</summary>
+                <div class="courses-list">
+                    <div class="course-row"><span class="course-year">2026</span><div><strong>Uso estratégico de la IA Generativa en Ciencia e Investigación</strong> — CSIC</div></div>
+                    <div class="course-row"><span class="course-year">2026</span><div><strong>Experto en Inteligencia Artificial y Big Data</strong> — BeJob y Samsung</div></div>
+                    <div class="course-row"><span class="course-year">2026</span><div><strong>Introducción al desarrollo web</strong> — BeJob y Samsung</div></div>
+                    <div class="course-row"><span class="course-year">2026</span><div><strong>Generative AI Essentials on AWS</strong> — Amazon Web Services (AWS)</div></div>
+                    <div class="course-row"><span class="course-year">2025</span><div><strong>MOOC Machine Learning y Big Data para la Bioinformática (5ª Ed.)</strong> — Universidad de Granada</div></div>
+                    <div class="course-row"><span class="course-year">2025</span><div><strong>Iniciación a la programación en Python</strong> — CSIC</div></div>
+                    <div class="course-row"><span class="course-year">2025</span><div><strong>Producción y distribución de contenido multimedia para profesionales del CSIC</strong> — RTVE</div></div>
+                    <div class="course-row"><span class="course-year">2025</span><div><strong>El portfolio como instrumento de aprendizaje y desarrollo personal</strong> — CSIC</div></div>
+                    <div class="course-row"><span class="course-year">2024</span><div><strong>Microbioma humano: Su implicación en la salud</strong> (100 h) — Sociedad Española de Microbiología</div></div>
+                    <div class="course-row"><span class="course-year">2024</span><div><strong>Química Analítica Básica</strong> (10 h) — Universidad de Tokyo</div></div>
+                    <div class="course-row"><span class="course-year">2022</span><div><strong>Curso R básico y avanzado</strong> (21 h) — Udemy Academy</div></div>
+                    <div class="course-row"><span class="course-year">2020–21</span><div><strong>Formación Técnico-Práctica Agraria (Cód. 20ª5V2780201)</strong> (260 h) — IFAPA La Mojonera</div></div>
+                    <div class="course-row"><span class="course-year">2020</span><div><strong>Jornadas: Piensos para Acuicultura, Jóvenes Investigadores y Transferencia Biotecnológica</strong> — Campus CEIMAR / UAL</div></div>
+                    <div class="course-row"><span class="course-year">2019</span><div><strong>Los genes que comemos: Presente y futuro de la mejora genética de frutas y hortalizas</strong> (25 h) — UAL</div></div>
+                </div>
+            </details>
+        </section>
+
+        <!-- DIVULGACIÓN CIENTÍFICA -->
+        <section id="divulgacion" class="section">
+            <div class="section-header">
+                <h2>Divulgación Científica</h2>
+                <p>Acercando la biotecnología y la ciencia a la sociedad</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-media card">
+                    <img src="biotechnofarm.jpg" alt="Divulgación científica en Biotechnofarm" loading="lazy">
+                    <span class="caption">Participación en actividades de divulgación Biotechnofarm</span>
+                </div>
+
+                <div class="about-text card">
+                    <h3>Comunicación y Cultura Científica</h3>
+                    <p>
+                        Participo activamente en iniciativas de divulgación como <strong>Biotechnofarm</strong> y <strong>La Noche Europea de los Investigadores</strong>, en colaboración con asociaciones como <a href="https://asban.org/" target="_blank" rel="noopener">AsBAn</a> y <a href="https://febiotec.es/" target="_blank" rel="noopener">FEBiotec</a>.
+                    </p>
+                    <p>
+                        A través de talleres experimentales y charlas educativas, trabajo para acercar la biotecnología, la microbiología y la genómica tanto a estudiantes preuniversitarios como al público general.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="section">
+            <div class="contact-box card">
+                <h2>Contacto</h2>
+                <p>¿Quieres colaborar en proyectos de genómica, bioinformática o divulgación científica?</p>
+                <div class="contact-links">
+                    <a href="mailto:david.ferrer@csic.es" class="btn btn-primary">david.ferrer@csic.es</a>
+                    <a href="https://www.linkedin.com/in/david-ferrer-zamora/" target="_blank" rel="noopener" class="btn btn-secondary">Perfil de LinkedIn</a>
+                    <a href="https://github.com/dfz888" target="_blank" rel="noopener" class="btn btn-secondary">GitHub (@dfz888)</a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <p>© 2026 David Ferrer Zamora · Portfolio Científico</p>
+    </footer>
+
 </body>
 </html>
-
-
